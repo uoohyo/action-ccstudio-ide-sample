@@ -1,0 +1,73 @@
+name: Test CCS v21.1.0.00012
+
+run-name: Verify 21.1.0.00012 ${{ inputs.validation_key || github.sha }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      validation_key:
+        description: 'Action, image and sample revision fingerprint'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+env:
+  VALIDATION_KEY: ${{ inputs.validation_key }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+jobs:
+  test:
+    name: Build & Test
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        config: [Debug, Release]
+      fail-fast: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Remove previous configuration outputs
+        run: rm -rf -- 'projects/f28335_v21.1.0.00012/${{ matrix.config }}'
+
+      - name: Verify requested upstream revision
+        run: python3 .github/scripts/dispatch-tests.py verify ccs '21.1.0.00012'
+
+      - name: Build with CCS v21.1.0.00012 - ${{ matrix.config }}
+        id: build
+        uses: uoohyo/action-ccstudio-ide@v21.1.0.00012
+        continue-on-error: true
+        with:
+          project-path: 'projects/f28335_v21.1.0.00012'
+          project-name: 'f28335_v21.1.0.00012'
+          build-config: ${{ matrix.config }}
+          components: 'PF_C28'
+
+      - name: Verify Build Output
+        id: verify
+        if: always()
+        env:
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+        run: |
+          python3 .github/scripts/verify_output.py "$BUILD_OUTCOME" \
+            'projects/f28335_v21.1.0.00012/${{ matrix.config }}' 'projects/f28335_v21.1.0.00012/${{ matrix.config }}/f28335_v21.1.0.00012.out'
+          python3 .github/scripts/dispatch-tests.py verify ccs '21.1.0.00012'
+          echo "status=success" >> "$GITHUB_OUTPUT"
+
+      - name: Save Test Result
+        if: always()
+        env:
+          VALIDATION_KEY: ${{ inputs.validation_key }}
+          RESULT_STATUS: ${{ steps.verify.outputs.status || 'failure' }}
+        run: python3 .github/scripts/test_results.py save '21.1.0.00012' '${{ matrix.config }}' "$RESULT_STATUS"
+
+      - name: Upload Test Result
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-result-21.1.0.00012-${{ matrix.config }}-attempt-${{ github.run_attempt }}
+          path: .github/test-results/21.1.0.00012-${{ matrix.config }}.json
+          if-no-files-found: error
+          retention-days: 90
