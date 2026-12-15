@@ -7,12 +7,12 @@
     "Debug": "success",
     "Release": "success"
   },
-  "head_sha": "d2b2ff9db5413a267bd458ef3b9b2023e5f75a77",
+  "head_sha": "7b44f72c110860a4509ce5053e6ea4b44baa5b77",
   "branch": "main",
-  "run_id": "40131433882",
+  "run_id": "49499268594",
   "run_attempt": 1,
-  "timestamp": "2026-10-24T20:52:49Z",
-  "collected_at": "2026-12-14T14:05:18Z",
-  "log_url": "https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/40131433882",
+  "timestamp": "2026-12-15T08:48:41Z",
+  "collected_at": "2026-12-15T08:49:05Z",
+  "log_url": "https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49499268594",
   "workflow_conclusion": "success"
 }
