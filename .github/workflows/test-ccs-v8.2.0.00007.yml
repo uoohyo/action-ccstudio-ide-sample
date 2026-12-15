@@ -1,19 +1,21 @@
 name: Test CCS v8.2.0.00007
 
+run-name: Verify 8.2.0.00007 ${{ inputs.validation_key || github.sha }}
+
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'projects/f28335_v8.2.0.00007/**'
-      - '.github/workflows/test-ccs-v8.2.0.00007.yml'
-      - '.github/templates/test-ccs-template.yml'
-      - '.github/scripts/verify_output.py'
-      - '.github/scripts/test_results.py'
   workflow_dispatch:
+    inputs:
+      validation_key:
+        description: 'Action, image and sample revision fingerprint'
+        type: string
+        default: ''
 
 permissions:
   contents: read
+
+env:
+  VALIDATION_KEY: ${{ inputs.validation_key }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 jobs:
   test:
@@ -29,6 +31,9 @@ jobs:
 
       - name: Remove previous configuration outputs
         run: rm -rf -- 'projects/f28335_v8.2.0.00007/${{ matrix.config }}'
+
+      - name: Verify requested upstream revision
+        run: python3 .github/scripts/dispatch-tests.py verify ccs '8.2.0.00007'
 
       - name: Build with CCS v8.2.0.00007 - ${{ matrix.config }}
         id: build
@@ -48,11 +53,13 @@ jobs:
         run: |
           python3 .github/scripts/verify_output.py "$BUILD_OUTCOME" \
             'projects/f28335_v8.2.0.00007/${{ matrix.config }}' 'projects/f28335_v8.2.0.00007/${{ matrix.config }}/f28335_v8.2.0.00007.out'
+          python3 .github/scripts/dispatch-tests.py verify ccs '8.2.0.00007'
           echo "status=success" >> "$GITHUB_OUTPUT"
 
       - name: Save Test Result
         if: always()
         env:
+          VALIDATION_KEY: ${{ inputs.validation_key }}
           RESULT_STATUS: ${{ steps.verify.outputs.status || 'failure' }}
         run: python3 .github/scripts/test_results.py save '8.2.0.00007' '${{ matrix.config }}' "$RESULT_STATUS"
 
