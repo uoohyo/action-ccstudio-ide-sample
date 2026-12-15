@@ -23,7 +23,7 @@ Results below refer to the linked main-branch run, not a moving branch badge. Pe
 | Version | Recorded status | Debug / Release | Commit | Run updated (UTC) | Details |
 |---|---|---|---|---|---|
 | v21.1.0.00012 | success | success / success | cca1db09e5a3 | 2026-12-15T16:56:30Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593355198) |
-| v21.0.1.00010 | pending | missing / missing | cca1db09e5a3 | 2026-12-15T16:54:17Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593343909) |
+| v21.0.1.00010 | success | success / success | cca1db09e5a3 | 2026-12-15T16:57:42Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593343909) |
 | v21.0.0.00014 | success | success / success | cca1db09e5a3 | 2026-12-15T16:56:56Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593330733) |
 | v20.5.1.00012 | success | success / success | cca1db09e5a3 | 2026-12-15T16:51:50Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593318321) |
 | v20.5.0.00028 | success | success / success | cca1db09e5a3 | 2026-12-15T16:56:18Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593306649) |
@@ -39,12 +39,12 @@ Results below refer to the linked main-branch run, not a moving branch badge. Pe
 | v20.0.0.00012 | success | success / success | 448879dcc31a | 2026-12-15T16:56:43Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593195947) |
 | v12.8.1.00005 | success | success / success | 448879dcc31a | 2026-12-15T16:53:37Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593185935) |
 | v12.8.0.00012 | success | success / success | 448879dcc31a | 2026-12-15T16:54:41Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593176188) |
-| v12.7.1.00001 | pending | missing / missing | 448879dcc31a | 2026-12-15T16:53:30Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593163843) |
-| v12.7.0.00007 | pending | missing / missing | 448879dcc31a | 2026-12-15T16:52:55Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593151808) |
+| v12.7.1.00001 | success | success / success | 448879dcc31a | 2026-12-15T16:58:04Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593163843) |
+| v12.7.0.00007 | success | success / success | 448879dcc31a | 2026-12-15T16:58:01Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593151808) |
 | v12.6.0.00008 | success | success / success | 448879dcc31a | 2026-12-15T16:54:18Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593141396) |
-| v12.5.0.00007 | pending | missing / missing | 448879dcc31a | 2026-12-15T16:53:03Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593132511) |
+| v12.5.0.00007 | success | success / success | 448879dcc31a | 2026-12-15T16:58:06Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593132511) |
 | v12.4.0.00007 | success | success / success | 448879dcc31a | 2026-12-15T16:56:00Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593122811) |
-| v12.3.0.00005 | pending | missing / missing | 448879dcc31a | 2026-12-15T16:53:01Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593111149) |
+| v12.3.0.00005 | success | success / success | 448879dcc31a | 2026-12-15T16:57:18Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593111149) |
 | v12.2.0.00009 | success | success / success | 448879dcc31a | 2026-12-15T16:55:35Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593099121) |
 | v12.1.0.00007 | success | success / success | 448879dcc31a | 2026-12-15T16:55:59Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593092126) |
 | v12.0.0.00009 | success | success / success | 448879dcc31a | 2026-12-15T16:49:31Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593080388) |
@@ -56,7 +56,7 @@ Results below refer to the linked main-branch run, not a moving branch badge. Pe
 | v10.3.0.00007 | success | success / success | 448879dcc31a | 2026-12-15T16:48:46Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593014480) |
 | v10.2.0.00009 | success | success / success | 448879dcc31a | 2026-12-15T16:54:51Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592999443) |
 | v10.1.1.00004 | success | success / success | 448879dcc31a | 2026-12-15T16:54:37Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592989690) |
-| v10.1.0.00010 | pending | missing / missing | 448879dcc31a | 2026-12-15T16:53:24Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592978307) |
+| v10.1.0.00010 | success | success / success | 448879dcc31a | 2026-12-15T16:57:21Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592978307) |
 | v10.0.0.00010 | success | success / success | 448879dcc31a | 2026-12-15T16:48:18Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592966482) |
 | v9.3.0.00012 | success | success / success | 448879dcc31a | 2026-12-15T16:55:16Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592954198) |
 | v9.2.0.00013 | success | success / success | 448879dcc31a | 2026-12-15T16:52:54Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592941568) |
