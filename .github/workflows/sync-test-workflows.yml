@@ -10,11 +10,14 @@ on:
     paths:
       - '.github/workflows/sync-test-workflows.yml'
       - '.github/templates/**'
-      - '.github/scripts/push-workflows.sh'
+      - '.github/scripts/**'
   push:
     branches: [main]
     paths:
       - '.github/templates/test-ccs-template.yml'
+      - '.github/scripts/**'
+      - '.github/workflows/sync-test-workflows.yml'
+      - 'projects/**'
 
 concurrency:
   group: sync-test-workflows-${{ github.ref }}

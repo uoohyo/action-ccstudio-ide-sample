@@ -3,15 +3,6 @@ name: Test CCS v8.2.0.00007
 run-name: Verify 8.2.0.00007 ${{ inputs.validation_key || github.sha }}
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - 'projects/f28335_v8.2.0.00007/**'
-      - '.github/workflows/test-ccs-v8.2.0.00007.yml'
-      - '.github/templates/test-ccs-template.yml'
-      - '.github/scripts/verify_output.py'
-      - '.github/scripts/test_results.py'
   workflow_dispatch:
     inputs:
       validation_key:
