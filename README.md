@@ -22,7 +22,7 @@ Results below refer to the linked main-branch run, not a moving branch badge. Pe
 
 | Version | Recorded status | Debug / Release | Commit | Run updated (UTC) | Details |
 |---|---|---|---|---|---|
-| v21.1.0.00012 | pending | missing / missing | b64567737a3e | 2026-12-15T09:01:13Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49503189423) |
+| v21.1.0.00012 | success | success / success | b64567737a3e | 2026-12-15T09:04:52Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49503189423) |
 | v21.0.1.00010 | success | success / success | 7b44f72c1108 | 2026-12-15T08:50:33Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49499502505) |
 | v21.0.0.00014 | success | success / success | 7b44f72c1108 | 2026-12-15T08:49:06Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49499496161) |
 | v20.5.1.00012 | success | success / success | 7b44f72c1108 | 2026-12-15T08:51:24Z | [Run](https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49499488954) |
