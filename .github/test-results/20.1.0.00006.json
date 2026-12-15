@@ -1,14 +1,18 @@
 {
   "schema_version": 2,
   "version": "20.1.0.00006",
-  "status": "pending",
-  "collection_status": "pending",
-  "configurations": {},
-  "collected_at": "2026-12-15T16:50:45Z",
+  "status": "success",
+  "collection_status": "complete",
+  "configurations": {
+    "Release": "success",
+    "Debug": "success"
+  },
   "head_sha": "448879dcc31aa934156de28f90025f5044a3162c",
   "branch": "main",
   "run_id": "49593231430",
   "run_attempt": 1,
-  "timestamp": "2026-12-15T16:50:30Z",
-  "log_url": "https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593231430"
+  "timestamp": "2026-12-15T16:53:28Z",
+  "collected_at": "2026-12-15T16:55:06Z",
+  "log_url": "https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49593231430",
+  "workflow_conclusion": "success"
 }
