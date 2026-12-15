@@ -132,3 +132,5 @@ Test completion refreshes the README immediately; the periodic collector remains
 New CCS patch/minor versions copy the nearest checked-in project from the same CCS major, preserving compiler/device settings and replacing the project name. Existing projects are preserved. A new CCS major requires a checked-in baseline before automatic testing; project generation alone does not certify compiler compatibility.
 
 Changes to sample sources, templates or automation scripts on `main` use the same revision-aware synchronization workflow as release notifications. Per-version workflows run through explicit dispatch, avoiding duplicate push and notification builds.
+
+The synchronization workflow uses `PAT_TOKEN` with Actions write permission for test dispatch so start/completion events can trigger README collection. The default token is retained for read-only test evidence and README commits.
