@@ -4,15 +4,15 @@
   "status": "success",
   "collection_status": "complete",
   "configurations": {
-    "Release": "success",
-    "Debug": "success"
+    "Debug": "success",
+    "Release": "success"
   },
   "head_sha": "448879dcc31aa934156de28f90025f5044a3162c",
   "branch": "main",
   "run_id": "49592799807",
   "run_attempt": 1,
   "timestamp": "2026-12-15T16:48:15Z",
-  "collected_at": "2026-12-20T17:25:28Z",
+  "collected_at": "2026-12-20T21:38:16Z",
   "log_url": "https://github.com/uoohyo/action-ccstudio-ide-sample/actions/runs/49592799807",
   "workflow_conclusion": "success"
 }
